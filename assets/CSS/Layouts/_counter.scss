@@ -1,0 +1,26 @@
+.counter-area {
+    @include bg;
+    .counter {
+        display: grid;
+        grid-template-columns: repeat(4, auto);
+        column-gap: 30px;
+        text-align: center;
+        color: #fff;
+        .single-counter {
+            i {
+                font-size: 45px;
+            }
+            h4 {
+                text-transform: capitalize;
+                font-weight: 400;
+                span {
+                    display: block;
+                    font-size: 35px;
+                    margin-top: 22px;
+                    font-weight: 700;
+                    margin-bottom: 11px;
+                }
+            }
+        }
+    }
+}

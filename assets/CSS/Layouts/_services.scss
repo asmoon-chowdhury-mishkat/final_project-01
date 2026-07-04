@@ -1,0 +1,25 @@
+.services-area {
+    .services {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-gap: 25px;
+            .single-service {
+                padding: 28px 18px;
+                box-shadow: 0 16px 42px #f2f2f2;
+                transition: .3s;
+                border-bottom: 2px solid  transparent;
+                &:hover {
+                    border-color: #ff7720;
+                }
+                i {
+                    font-size: 24px;
+                }
+                h4 {
+                    text-transform: capitalize;
+                    margin: 12px 0 6px;
+                    font-weight: 600;
+                }                
+            }
+    }
+}
+

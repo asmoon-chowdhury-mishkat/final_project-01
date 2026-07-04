@@ -1,0 +1,30 @@
+.subscribe-area {
+    @include bg;
+    color: #fff;
+    .subscribe {
+        max-width: 710px;
+        margin: 0 auto;
+        form {
+            position: relative;
+            input {
+                width: 100%;
+                padding: 18px;
+                border-radius: 50px;
+                border: 0;
+            }
+            input[type="submit"] {
+                width: auto;
+                position: absolute;
+                right: -1px;
+                font-size: 25px;
+                background-color: #ff7720;
+                cursor: pointer;
+                top: 0;
+                bottom: 0;
+                padding: 11px;
+                font-weight: 600;
+                color: #fff;
+            }
+        }
+    }
+}

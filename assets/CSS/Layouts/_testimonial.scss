@@ -1,0 +1,103 @@
+.testimonial-area {
+    @include bg;
+    color: #fff;
+
+    .testimonials {
+        .slick-slide {
+            margin: 0 11px;
+        }
+
+        .slick-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            border: 0;
+            background-color: teal;
+            width: 43px;
+            height: 43px;
+            line-height: 43px;
+            color: #fff;
+            border-radius: 50%;
+            font-size: 17px;
+            cursor: pointer;
+
+            &.slick-prev {
+                left: -80px;
+            }
+
+            &.slick-next {
+                right: -80px;
+            }
+        }
+
+        .slick-dots {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+
+            li {
+                display: inline-block;
+                margin: 6px;
+
+                button {
+                    border: 0;
+                    background-color: #ddd;
+                    width: 20px;
+                    height: 20px;
+                    border-radius: 50%;
+                    cursor: pointer;
+                }
+
+                &.slick-active button {
+                    background-color: teal;
+                    color: #fff;
+                }
+            }
+        }
+
+        .single-testimonial {
+            border: 2px solid #ddd;
+            padding: 32px 22px;
+            text-align: center;
+
+            i {
+                font-size: 35px;
+                border: 1px solid #ddd;
+                border-radius: 50%;
+                height: 52px;
+                width: 52px;
+                line-height: 52px;
+            }
+
+            p {
+                text-align: left;
+                margin: 16px 0;
+            }
+
+            .employee-info {
+                display: flex;
+                align-items: center;
+                max-width: 235px;
+                margin: 0 auto;
+                margin-bottom: -10px;
+
+                img {
+                    max-width: 50px;
+                    border-radius: 50%;
+                }
+
+                h4 {
+                    font-size: 21px;
+                    text-align: left;
+                    margin-left: 10px;
+                    line-height: 21px;
+
+                    span {
+                        font-size: 17px;
+                        font-weight: 300;
+                    }
+                }
+            }
+        }
+    }
+}

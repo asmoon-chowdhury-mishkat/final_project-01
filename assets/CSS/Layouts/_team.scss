@@ -1,0 +1,48 @@
+.team-area {
+    .team {
+        display: grid;
+        grid-template-columns: repeat(3, auto);
+        column-gap: 32px;
+        .team-person {
+            background-size: cover;
+            background-position: top;
+            height: 400px;
+            position: relative;
+            overflow: hidden;
+            &:hover {
+                .team-content {
+                    bottom: 0;
+                }
+            }
+            .team-content {
+                position: absolute;
+                bottom: -116px;
+                color: #fff;
+                background-color: #333;
+                width: 100%;
+                padding: 14px 0;
+                text-align: center;
+                transition: .3s;
+                h4 {
+                    text-transform: capitalize;
+                    font-size: 27px;
+                    span {
+                        display: block;
+                        font-size: 19px;
+                        margin:  3px 0;
+                    }
+                }
+                a {
+                    color: #fff;
+                    font-size: 22px;
+                    transition: .4s;
+                    margin: 0 3px;
+                    &:hover {
+                        color: #205fff;
+                    }
+                }
+            }
+        }
+    }
+}
+

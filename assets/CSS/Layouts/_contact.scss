@@ -1,0 +1,54 @@
+.contact-area {
+    .contact {
+        display: grid;
+        grid-template-columns: repeat(2, 49%);
+        column-gap: 2%;
+        .contact-adress {
+            display: grid;
+            grid-template-columns: repeat(2, 48%);
+            grid-gap: 4%;
+            .single-address {
+                display: flex;
+                align-items: center;
+                i {
+                    width: 51px;
+                    height: 51px;
+                    line-height: 49px;
+                    font-size: 25px;
+                    background-color: #ff7720;
+                    margin-right: 8px;
+                }
+                h4 {
+                    font-size: 18px;
+                    font-weight: 700;
+                    span {
+                        display: block;
+                        font-size: 13px;
+                        font-weight: normal;
+                    }
+                }
+            }
+        }
+        .contact-form {
+            form {
+                input, textarea {
+                    width: 100%;
+                    padding: 15px;
+                    border: 2px solid #f2f2f2;
+                    margin-bottom: 15px;
+                    border-radius: 5px;
+                }
+                input[type="submit"] {
+                    background-color: #ff7720;
+                    font-size: 25px;
+                    font-weight: 600;
+                    text-transform: uppercase;
+                    color: #fff;
+                    &:hover {
+                        cursor: pointer;
+                    }
+                }
+            }
+        }
+    }
+}

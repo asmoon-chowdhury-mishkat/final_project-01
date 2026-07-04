@@ -1,0 +1,49 @@
+.price-area {
+    .price-box {
+        display: grid;
+        grid-template-columns: repeat(3, auto);
+        column-gap: 32px;
+        .single-price-box {
+            text-align: center;
+            border: 2px solid #ddd;
+            padding: 35px;
+            &.active {
+                h3 {
+                    background-color: #ff7720;
+                    color: #fff;
+                }
+            }
+            h4 {
+                text-transform: capitalize;
+                font-size: 28px;
+                font-weight: 300;
+            } 
+            h3 {
+                font-size: 42px;
+                font-weight: bold;
+                margin: 15px 0;
+                background-color: #f2f2f2;
+                padding: 27px 0;
+                span {
+                    font-size: 21px;
+                    font-weight: normal;
+                }                
+            } 
+            ul {
+                li {
+                    border-bottom: 1px solid #ddd;
+                    padding-bottom: 11px;
+                    margin-bottom: 11px;
+                    &:last-child {
+                        border-bottom: 0;
+                        padding-bottom: 0;
+                        margin-bottom: 0;
+                    }
+                }
+            } 
+            a {
+                margin-top: 25px;
+            }                                 
+        }
+    }
+}

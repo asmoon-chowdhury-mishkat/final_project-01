@@ -1,0 +1,58 @@
+.projects-area {
+    .project {
+        display: grid;
+        grid-template-columns: repeat(3, auto);
+        .single-project {
+            background-position: center;
+            background-size: cover;
+            height: 350px;
+            position: relative;
+            &:hover {
+                .project-content {
+                    opacity: 1;
+                    transform: scale(1);
+                    visibility: visible;
+                }
+            }
+            .project-content {
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+                height: 100%;
+                justify-content: center;
+                align-items: center;
+                color: #fff;
+                position: absolute;
+                z-index: 2;
+                visibility: hidden;
+                opacity: 0;
+                transform: scale(0);
+                transition: 0.5s;
+                a {
+                    font-size: 32px;
+                    color: #fff;
+                }
+                h4 {
+                    text-transform: capitalize;
+                    font-size: 25px;
+                    margin-top: 12px;
+                    span {
+                        display: block;
+                        font-size: 20px;
+                        margin-top: 5px;
+                        font-weight: 300;
+                    }                    
+                }       
+                &:before {
+                    background-color: #333;
+                    opacity: .75;
+                    z-index: -1;
+                    width: 100%;
+                    height: 100%;
+                    content: "";
+                    position: absolute;
+                }                             
+            }
+        }
+    }
+}

@@ -1,0 +1,62 @@
+.about-area {
+    .about {
+        display: grid;
+        grid-template-columns: auto auto;
+        grid-gap: 30px;
+        .about-content {
+            h4 {
+                text-transform: capitalize;
+                margin-bottom: 15px;
+            }
+            p {
+                margin-bottom: 15px;
+            }
+            }
+        }
+        .about-img {
+            position: relative;
+            &:after {
+                position: absolute;
+                content: "";
+                width: 100%;
+                height: 100%;
+                background-color: burlywood;
+                right: -20px;
+                bottom: -18px;
+                z-index: -1;
+        }
+    }
+    .about-bottom {
+        display: grid;
+        grid-template-columns: repeat(3, 31%);
+        justify-content: space-between;
+        .single-about {
+            i {
+                width: 43px;
+                height: 43px;
+                line-height: 40px;
+                border: 2px solid #f2f2f2;
+                font-size: 25px;
+                border-radius: 50%;
+            }
+            h4 {
+                text-transform: capitalize;
+                margin: 14px 0;
+                font-weight: 600;
+                font-size: 28px;
+            }
+            a {
+                display: inline-block;
+                text-transform: capitalize;
+                font-size: 20px;
+                margin-top: 8px;
+                transition: .3s;
+                &:hover {
+                    color: #ff7720;
+                }
+            }
+
+        }
+
+    }
+}

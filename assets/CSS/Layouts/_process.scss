@@ -1,0 +1,30 @@
+.process-area {
+    @include bg;
+    color: #fff;
+    .process {
+        display: grid;
+        grid-template-columns: repeat(4, 23.50%);
+        column-gap: 23.7px;
+        .single-process {
+            h4 {
+                text-transform: capitalize;
+                font-size: 21px;
+                position: relative;
+                background-color: #ff7720;
+                padding: 8px;
+                border-radius: 5px;
+                span {
+                    position: absolute;
+                    right: 0;
+                    top: 0;
+                    background-color: orange;
+                    padding: 8px 18px;
+                    border-radius: 5px;
+                }
+            }
+            p {
+                margin-top: 14px;
+            }
+        } 
+    }
+}
